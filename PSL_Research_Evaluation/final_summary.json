@@ -1,0 +1,19 @@
+{
+    "model": "PSL MLP",
+    "input_features": 42,
+    "output_classes": 37,
+    "train_samples": 3578,
+    "validation_samples": 767,
+    "test_samples": 767,
+    "test_correct": 766,
+    "test_errors": 1,
+    "test_accuracy": 0.9986962190352021,
+    "balanced_accuracy": 0.9987129987129986,
+    "macro_f1": 0.9989898038678525,
+    "weighted_f1": 0.9986887853774997,
+    "top3_accuracy": 1.0,
+    "ece": 0.0017634140621419297,
+    "brier_score": 0.003318811246236027,
+    "wilson_95_lower": 0.9926519698983848,
+    "wilson_95_upper": 0.9997698194809123
+}

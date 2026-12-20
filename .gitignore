@@ -1,0 +1,5 @@
+cloudflared
+hand_landmarker.task
+.virtual_documents/
+__pycache__/
+*.pyc

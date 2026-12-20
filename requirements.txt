@@ -1,0 +1,7 @@
+streamlit
+torch
+opencv-python-headless
+mediapipe
+numpy
+pandas
+matplotlib
